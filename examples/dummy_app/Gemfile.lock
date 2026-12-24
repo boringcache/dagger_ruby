@@ -6,7 +6,7 @@ GEM
     logger (1.7.0)
     mustermann (3.1.1)
     nio4r (2.7.5)
-    puma (8.1.4)
+    puma (8.2.0)
       nio4r (~> 2.0)
     rack (3.2.9)
     rack-protection (4.2.2)
@@ -31,7 +31,7 @@ PLATFORMS
 
 DEPENDENCIES
   json (~> 2.21)
-  puma (~> 8.0)
+  puma (~> 8.2)
   sinatra (~> 4.2)
 
 BUNDLED WITH
