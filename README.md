@@ -68,7 +68,7 @@ DaggerRuby.connection do |client|
   gems = client.cache_volume("bundle-cache")
 
   tests = client.container
-                .from("ruby:4.0.6")
+                .from("ruby:4.0.10")
                 .with_directory("/src", source)
                 .with_mounted_cache("/usr/local/bundle", gems)
                 .with_workdir("/src")

@@ -16,7 +16,7 @@ body:
     id: versions
     attributes:
       label: Ruby and Dagger versions
-      placeholder: Ruby 4.0.6, Dagger 0.21.8
+      placeholder: Ruby 4.0.10, Dagger 0.21.8
     validations:
       required: true
   - type: textarea

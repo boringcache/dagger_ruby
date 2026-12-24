@@ -7,7 +7,7 @@ DaggerRuby.connection do |client|
   puts "Building Ruby Sinatra application..."
 
   container = client.container
-                    .from("ruby:4.0.6")
+                    .from("ruby:4.0.10")
                     .with_mounted_cache("/usr/local/bundle", cache)
                     .with_directory("/app", app_dir)
                     .with_workdir("/app")
