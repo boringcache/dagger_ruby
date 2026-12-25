@@ -19,5 +19,5 @@ group :test do
   gem "minitest-reporters", "~> 1.8"
   gem "mocha", "~> 3.1"
   gem "simplecov", "~> 1.2.0"
-  gem "webmock", "~> 4.0"
+  gem "webmock", "~> 6.0"
 end
