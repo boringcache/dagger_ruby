@@ -10,14 +10,14 @@ group :development do
   gem "bundler-audit", "~> 0.9"
   gem "rake", "~> 13.4"
   gem "rubocop", "~> 1.93"
-  gem "rubocop-minitest", "~> 0.40"
+  gem "rubocop-minitest", "~> 0.42"
   gem "rubocop-rake", "~> 0.7"
 end
 
 group :test do
   gem "minitest", "~> 6.1"
   gem "minitest-reporters", "~> 1.8"
-  gem "mocha", "~> 3.1"
+  gem "mocha", "~> 4.0"
   gem "simplecov", "~> 1.2.0"
-  gem "webmock", "~> 4.0"
+  gem "webmock", "~> 6.0"
 end
